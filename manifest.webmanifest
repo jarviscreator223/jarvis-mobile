@@ -1,0 +1,14 @@
+{
+  "name": "J.A.R.V.I.S Mobile",
+  "short_name": "J.A.R.V.I.S",
+  "description": "Osobisty panel sterowania J.A.R.V.I.S",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050b14",
+  "theme_color": "#07111f",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
