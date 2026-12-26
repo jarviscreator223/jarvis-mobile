@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="J.A.R.V.I.S Mobile — osobisty panel sterowania">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>J.A.R.V.I.S Mobile</title>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="orb">J</div><div><div class="eyebrow">PERSONAL AI SYSTEM</div><div class="brandname">J.A.R.V.I.S <span>MOBILE</span></div></div></div>
+      <div class="status"><i></i> SYSTEM ONLINE</div>
+    </header>
+
+    <main>
+      <section class="hero panel">
+        <div class="eyebrow">SYSTEM OVERVIEW</div>
+        <h1>Witaj.</h1>
+        <p>W czym mogę pomóc?</p>
+        <div class="hero-bottom"><span>CORE STATUS</span><strong>GOTOWY DO PRACY</strong></div>
+      </section>
+
+      <section class="metrics">
+        <article class="metric panel"><span>ZADANIA</span><strong id="taskCount">0</strong><small>zapisane lokalnie</small></article>
+        <article class="metric panel"><span>NOTATKI</span><strong id="noteCount">0</strong><small>zapisane lokalnie</small></article>
+      </section>
+
+      <section class="panel section" id="tasks">
+        <div class="section-head"><div><div class="eyebrow">TASK ENGINE</div><h2>Zadania</h2></div><span class="tag">01</span></div>
+        <form id="taskForm" class="entry"><input id="taskInput" maxlength="120" placeholder="Dodaj nowe zadanie…" autocomplete="off"><button aria-label="Dodaj zadanie">+</button></form>
+        <ul id="taskList" class="items"></ul>
+      </section>
+
+      <section class="panel section" id="notes">
+        <div class="section-head"><div><div class="eyebrow">MEMORY ENGINE</div><h2>Notatki</h2></div><span class="tag">02</span></div>
+        <form id="noteForm" class="entry"><input id="noteInput" maxlength="240" placeholder="Wpisz notatkę…" autocomplete="off"><button aria-label="Zapisz notatkę">+</button></form>
+        <ul id="noteList" class="items"></ul>
+      </section>
+
+      <section class="panel section" id="assistant">
+        <div class="section-head"><div><div class="eyebrow">COMMAND ENGINE</div><h2>Asystent</h2></div><span class="tag">03</span></div>
+        <p class="muted">Panel asystenta jest przygotowany. Po podłączeniu usługi AI będzie można prowadzić tutaj rozmowę i wykonywać polecenia.</p>
+        <div class="terminal"><span class="prompt">JARVIS://</span> CORE AWAITING CONFIGURATION<span class="cursor">_</span></div>
+      </section>
+
+      <section class="panel section" id="settings">
+        <div class="section-head"><div><div class="eyebrow">CONFIG ENGINE</div><h2>Ustawienia</h2></div><span class="tag">04</span></div>
+        <div class="setting-row"><span>Wersja aplikacji</span><strong>1.0.0</strong></div>
+        <div class="setting-row"><span>Język interfejsu</span><strong>Polski</strong></div>
+        <div class="setting-row"><span>Tryb</span><strong>Blue Terminal</strong></div>
+        <p class="muted tiny">Dane zadań i notatek są przechowywane lokalnie w tej przeglądarce. Nie są synchronizowane między urządzeniami.</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Nawigacja">
+      <a href="#top" class="active">⌂<span>Start</span></a>
+      <a href="#tasks">▤<span>Zadania</span></a>
+      <a href="#notes">▧<span>Notatki</span></a>
+      <a href="#assistant">◉<span>Asystent</span></a>
+      <a href="#settings">⚙<span>Ustawienia</span></a>
+    </nav>
+    <footer>J.A.R.V.I.S MOBILE <span>•</span> BUILD 1.0.0</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
